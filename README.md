@@ -1,16 +1,10 @@
-# MediFamily AI
-Open `index.html` in Chrome or another modern browser.
+# MediFamily AI — separate login page
 
-Features:
-- Family profile and emergency contact number
-- Medicine reminders with optional photo, time, repeat setting and notes
-- Large visual “Tablet time!” reminder, synthesized voice and alert tone
-- Taken, Snooze (5 minutes), Dismiss, and tap-to-call contact link
-- Food and water reminders
-- Local browser storage
+1. Extract this ZIP.
+2. Open `login.html` in a modern browser.
+3. Enter your name and any 4–8 digit family access code.
+4. Login opens `app.html`, the main dashboard. Use Logout to return.
 
-Important:
-- Keep the page open for reminders. Mobile browsers may suspend background tabs.
-- Browser notifications require permission and may require HTTPS or localhost.
-- The app cannot place calls automatically; the user must tap the call link.
-- This is a reminder demo, not a medical device. Confirm prescriptions and timing with a qualified healthcare professional.
+Includes medicine photo/time reminders, large Tablet time alert with voice and sound, Taken/Snooze/Dismiss, food and water reminders, family contact tap-to-call, and Created by Uday Charan.
+
+Limitations: Demo-only front-end login (not secure server authentication); data is stored in this browser. Keep dashboard open for reminders. Background reminders are not guaranteed; calls require a tap. Not a medical device.
